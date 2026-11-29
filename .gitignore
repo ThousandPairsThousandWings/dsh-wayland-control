@@ -3,3 +3,4 @@ build/
 gate.json
 *.log
 .DS_Store
+*.tgz
