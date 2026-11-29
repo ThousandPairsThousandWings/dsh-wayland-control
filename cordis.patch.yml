@@ -1,0 +1,17 @@
+# dsh-wayland-control — a Settings switch plus an MCP server that drives this
+# Wayland session. Paths resolve from the profile, so the package works from
+# npm, a local directory (link:) or a packed tarball alike.
+- insert:
+    - id: wayland-control
+      name: dsh-wayland-control
+    - id: wayland-control-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: desktop
+        transport: stdio
+        command: !!js process.execPath
+        args:
+          - !!js "ctx.get('profileContext').dir + '/node_modules/dsh-wayland-control/server.mjs'"
+        env:
+          WAYLAND_CONTROL_GATE: !!js "ctx.get('profileContext').home + '/wayland-control/gate.json'"
+        failOnStartupError: true

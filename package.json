@@ -1,0 +1,66 @@
+{
+  "name": "dsh-wayland-control",
+  "version": "1.0.0",
+  "description": "Desktop control for DeepSeek Harness on Wayland: screenshot, pointer, keyboard, windows and workspaces, behind a per-start switch.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "wayland",
+    "niri",
+    "desktop",
+    "automation",
+    "screenshot",
+    "mcp"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "server.mjs",
+    "bin",
+    "src",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "test": "node test/smoke.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.2.3-alpha.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings"]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThousandPairsThousandWings/dsh-wayland-control.git"
+  },
+  "homepage": "https://github.com/ThousandPairsThousandWings/dsh-wayland-control#readme",
+  "bugs": {
+    "url": "https://github.com/ThousandPairsThousandWings/dsh-wayland-control/issues"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Desktop control (niri / Wayland)",
+    "description": "Lets the agent screenshot, move, click, scroll, type and switch windows on this niri desktop. Gated by a switch in Settings, off on every start.",
+    "detail": "docs/DETAIL.md"
+  }
+}

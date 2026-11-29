@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "桌面控制（niri / Wayland）",
+    "description": "让 Agent 截图、移动鼠标、点击、滚动、输入文字和切换窗口，控制本机 niri 桌面；需在设置里打开总开关，每次启动默认关闭。",
+    "detail": "docs/DETAIL.md"
+  }
+}
