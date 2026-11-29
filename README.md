@@ -26,6 +26,12 @@ dsh plugin --profile <profile> add dsh-wayland-control
 
 桌面端请用应用内 **插件 → 添加插件**（profile 由桌面端管理，命令行 `--profile web` 装不到桌面端）。装完重启 DSH。
 
+**从 GitHub 源码（还没有 npm 包时）**
+
+```sh
+dsh plugin --profile <profile> add github:ThousandPairsThousandWings/dsh-wayland-control
+```
+
 **从本地目录（开发）**
 
 ```sh
